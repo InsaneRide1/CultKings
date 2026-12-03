@@ -6,6 +6,7 @@ Website for the Cult Kings apparel brand.
 
 - `index.html` is the whole site in one self-contained file (styles, scripts and the crest are inlined). Fonts load from Google Fonts.
 - `assets/logo.png` is the original full-size logo.
+- `assets/logo-dark.svg` is the white crest used everywhere on the dark site (inlined in `index.html`).
 
 ## Running it
 
